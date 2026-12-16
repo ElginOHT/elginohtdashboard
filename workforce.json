@@ -1,0 +1,1165 @@
+{
+  "total": 158,
+  "neighbourhoods": [
+    {
+      "name": "West",
+      "staff": 21,
+      "locations": 4
+    },
+    {
+      "name": "Central",
+      "staff": 113,
+      "locations": 50
+    },
+    {
+      "name": "East",
+      "staff": 24,
+      "locations": 11
+    }
+  ],
+  "locations": [
+    {
+      "address": "113 John Street South, Aylmer, Ontario, Canada",
+      "neighbourhood": "East",
+      "staff": 1,
+      "clinics": [
+        {
+          "name": "Elgin Family Health Organization (FHO)",
+          "unit": "",
+          "staff": 1,
+          "roles": {
+            "Physician": 1
+          },
+          "color": "#8b8663"
+        }
+      ],
+      "verified": false,
+      "postal_codes": [
+        "N5H 2C3"
+      ],
+      "color": "#2563a6"
+    },
+    {
+      "address": "35 Talbot Street East, Aylmer, Ontario, Canada",
+      "neighbourhood": "East",
+      "staff": 1,
+      "clinics": [
+        {
+          "name": "Hills Pharmacy",
+          "unit": "",
+          "staff": 1,
+          "roles": {
+            "Pharmacist": 1
+          },
+          "color": "#777e86"
+        }
+      ],
+      "verified": false,
+      "postal_codes": [
+        "N5H 1H3"
+      ],
+      "color": "#2563a6"
+    },
+    {
+      "address": "418 Talbot Street West, Aylmer, Ontario, Canada",
+      "neighbourhood": "East",
+      "staff": 2,
+      "clinics": [
+        {
+          "name": "Elgin Family Health Organization (FHO)",
+          "unit": "6",
+          "staff": 2,
+          "roles": {
+            "Physician": 1,
+            "Nurse Practitioner": 1
+          },
+          "color": "#a44e80"
+        }
+      ],
+      "verified": false,
+      "postal_codes": [
+        "N5H 1K9"
+      ],
+      "color": "#2563a6"
+    },
+    {
+      "address": "420 Talbot Street West, Aylmer, Ontario, Canada",
+      "neighbourhood": "East",
+      "staff": 1,
+      "clinics": [
+        {
+          "name": "Hills Pharmacy",
+          "unit": "",
+          "staff": 1,
+          "roles": {
+            "Pharmacist": 1
+          },
+          "color": "#777e86"
+        }
+      ],
+      "verified": false,
+      "postal_codes": [
+        "N5H 1K9"
+      ],
+      "color": "#2563a6"
+    },
+    {
+      "address": "424 Talbot Street West, Aylmer, Ontario, Canada",
+      "neighbourhood": "East",
+      "staff": 13,
+      "clinics": [
+        {
+          "name": "East Elgin Family Health Team",
+          "unit": "",
+          "staff": 13,
+          "roles": {
+            "Physician": 5,
+            "Nurse Practitioner": 4,
+            "Social Worker": 1,
+            "Nurse": 1,
+            "Pharmacist": 1,
+            "Office Administrators": 1
+          },
+          "color": "#777e86"
+        }
+      ],
+      "verified": true,
+      "postal_codes": [
+        "N5H 1K9"
+      ],
+      "color": "#2563a6"
+    },
+    {
+      "address": "465 Talbot Street West, Aylmer, Ontario, Canada",
+      "neighbourhood": "East",
+      "staff": 1,
+      "clinics": [
+        {
+          "name": "AgeCare Long Term Care Residence",
+          "unit": "",
+          "staff": 1,
+          "roles": {
+            "Physician": 1
+          },
+          "color": "#777e86"
+        }
+      ],
+      "verified": false,
+      "postal_codes": [
+        "N5H 3J5"
+      ],
+      "color": "#2563a6"
+    },
+    {
+      "address": "49462 Talbot Street East, Aylmer, Ontario, Canada",
+      "neighbourhood": "East",
+      "staff": 1,
+      "clinics": [
+        {
+          "name": "Terrace Lodge Long-Term Care",
+          "unit": "",
+          "staff": 1,
+          "roles": {
+            "Physician": 1
+          },
+          "color": "#777e86"
+        }
+      ],
+      "verified": false,
+      "postal_codes": [
+        "N5H 3A5"
+      ],
+      "color": "#2563a6"
+    },
+    {
+      "address": "6 Talbot Street West, Aylmer, Ontario, Canada",
+      "neighbourhood": "East",
+      "staff": 1,
+      "clinics": [
+        {
+          "name": "IDA Aylmer",
+          "unit": "",
+          "staff": 1,
+          "roles": {
+            "Pharmacist": 1
+          },
+          "color": "#777e86"
+        }
+      ],
+      "verified": false,
+      "postal_codes": [
+        "N5H 0B5"
+      ],
+      "color": "#2563a6"
+    },
+    {
+      "address": "657 John Street North, Aylmer, Ontario, Canada",
+      "neighbourhood": "East",
+      "staff": 1,
+      "clinics": [
+        {
+          "name": "No Frills Aylmer",
+          "unit": "",
+          "staff": 1,
+          "roles": {
+            "Pharmacist": 1
+          },
+          "color": "#777e86"
+        }
+      ],
+      "verified": false,
+      "postal_codes": [
+        "N5H 3J1"
+      ],
+      "color": "#2563a6"
+    },
+    {
+      "address": "14091 Belmont Road, Belmont, Ontario, Canada",
+      "neighbourhood": "Central",
+      "staff": 1,
+      "clinics": [
+        {
+          "name": "Belmont Pharmacy",
+          "unit": "",
+          "staff": 1,
+          "roles": {
+            "Pharmacist": 1
+          },
+          "color": "#777e86"
+        }
+      ],
+      "verified": false,
+      "postal_codes": [
+        "N0L 1B0"
+      ],
+      "color": "#278448"
+    },
+    {
+      "address": "156 Currie Road, Dutton, Ontario, Canada",
+      "neighbourhood": "West",
+      "staff": 2,
+      "clinics": [
+        {
+          "name": "Elgin Family Health Organization (FHO)",
+          "unit": "",
+          "staff": 2,
+          "roles": {
+            "Physician": 2
+          },
+          "color": "#25ecce"
+        }
+      ],
+      "verified": false,
+      "postal_codes": [
+        "N0L 1J0"
+      ],
+      "color": "#6c3f99"
+    },
+    {
+      "address": "172 Currie Road, Dutton, Ontario, Canada",
+      "neighbourhood": "West",
+      "staff": 1,
+      "clinics": [
+        {
+          "name": "Highland Pharmacy - Dutton",
+          "unit": "",
+          "staff": 1,
+          "roles": {
+            "Pharmacist": 1
+          },
+          "color": "#777e86"
+        }
+      ],
+      "verified": false,
+      "postal_codes": [
+        "N0L 1J0"
+      ],
+      "color": "#6c3f99"
+    },
+    {
+      "address": "41 Robinson Street, Port Burwell, Ontario, Canada",
+      "neighbourhood": "East",
+      "staff": 1,
+      "clinics": [
+        {
+          "name": "IDA Port Burwell",
+          "unit": "",
+          "staff": 1,
+          "roles": {
+            "Pharmacist": 1
+          },
+          "color": "#777e86"
+        }
+      ],
+      "verified": false,
+      "postal_codes": [
+        "N0J 1T0"
+      ],
+      "color": "#2563a6"
+    },
+    {
+      "address": "222 Colborne Street, Port Stanley, Ontario, Canada",
+      "neighbourhood": "Central",
+      "staff": 1,
+      "clinics": [
+        {
+          "name": "Highland Pharmacy - Port Stanley",
+          "unit": "",
+          "staff": 1,
+          "roles": {
+            "Pharmacist": 1
+          },
+          "color": "#777e86"
+        }
+      ],
+      "verified": false,
+      "postal_codes": [
+        "N5L 1C2"
+      ],
+      "color": "#278448"
+    },
+    {
+      "address": "285 Bridge Street, Port Stanley, Ontario, Canada",
+      "neighbourhood": "Central",
+      "staff": 3,
+      "clinics": [
+        {
+          "name": "Elgin Family Health Organization (FHO)",
+          "unit": "",
+          "staff": 3,
+          "roles": {
+            "Physician": 3
+          },
+          "color": "#6f61e6"
+        }
+      ],
+      "verified": false,
+      "postal_codes": [
+        "N5L 1J5"
+      ],
+      "color": "#278448"
+    },
+    {
+      "address": "35846 Talbot Line, Shedden, Ontario, Canada",
+      "neighbourhood": "Central",
+      "staff": 1,
+      "clinics": [
+        {
+          "name": "Elgin Family Health Organization (FHO)",
+          "unit": "",
+          "staff": 1,
+          "roles": {
+            "Physician": 1
+          },
+          "color": "#ff50d1"
+        }
+      ],
+      "verified": false,
+      "postal_codes": [
+        "N0L 2E0"
+      ],
+      "color": "#278448"
+    },
+    {
+      "address": "35855 Talbot Line, Shedden, Ontario, Canada",
+      "neighbourhood": "Central",
+      "staff": 1,
+      "clinics": [
+        {
+          "name": "Pharmasave Shedden",
+          "unit": "",
+          "staff": 1,
+          "roles": {
+            "Pharmacist": 1
+          },
+          "color": "#777e86"
+        }
+      ],
+      "verified": false,
+      "postal_codes": [
+        "N0L 2E0"
+      ],
+      "color": "#278448"
+    },
+    {
+      "address": "1055 Talbot Street, St. Thomas, Ontario, Canada",
+      "neighbourhood": "Central",
+      "staff": 4,
+      "clinics": [
+        {
+          "name": "Lisa's Wholehealth Pharmacy",
+          "unit": "7",
+          "staff": 3,
+          "roles": {
+            "Pharmacist": 2,
+            "Nurse Practitioner": 1
+          },
+          "color": "#777e86"
+        },
+        {
+          "name": "Thames Valley Family Health Team",
+          "unit": "7",
+          "staff": 1,
+          "roles": {
+            "Nurse Practitioner": 1
+          },
+          "color": "#777e86"
+        }
+      ],
+      "verified": false,
+      "postal_codes": [
+        "N5P 1G4"
+      ],
+      "color": "#278448"
+    },
+    {
+      "address": "1063 Talbot Street, St. Thomas, Ontario, Canada",
+      "neighbourhood": "Central",
+      "staff": 8,
+      "clinics": [
+        {
+          "name": "Elgin Family Health Organization (FHO)",
+          "unit": "50",
+          "staff": 3,
+          "roles": {
+            "Physician": 3
+          },
+          "color": "#7bb1f4"
+        },
+        {
+          "name": "Ontario Health atHome",
+          "unit": "70",
+          "staff": 3,
+          "roles": {
+            "Nurse Practitioner": 3
+          },
+          "color": "#777e86"
+        },
+        {
+          "name": "Real Canadian Superstore",
+          "unit": "50",
+          "staff": 1,
+          "roles": {
+            "Pharmacist": 1
+          },
+          "color": "#777e86"
+        },
+        {
+          "name": "Walmart Pharmacy St. Thomas",
+          "unit": "60",
+          "staff": 1,
+          "roles": {
+            "Pharmacist": 1
+          },
+          "color": "#777e86"
+        }
+      ],
+      "verified": true,
+      "postal_codes": [
+        "N5P 1G4",
+        "N5G 1P4"
+      ],
+      "color": "#278448"
+    },
+    {
+      "address": "107 Edward Street, St. Thomas, Ontario, Canada",
+      "neighbourhood": "Central",
+      "staff": 2,
+      "clinics": [
+        {
+          "name": "Elgin Family Health Organization (FHO)",
+          "unit": "106",
+          "staff": 1,
+          "roles": {
+            "Physician": 1
+          },
+          "color": "#b34d39"
+        },
+        {
+          "name": "Shoppers Drug Mart - Edward St.",
+          "unit": "101",
+          "staff": 1,
+          "roles": {
+            "Pharmacist": 1
+          },
+          "color": "#777e86"
+        }
+      ],
+      "verified": true,
+      "postal_codes": [
+        "N5P 1Y8"
+      ],
+      "color": "#278448"
+    },
+    {
+      "address": "114 Confederation Drive, St. Thomas, Ontario, Canada",
+      "neighbourhood": "Central",
+      "staff": 4,
+      "clinics": [
+        {
+          "name": "Confederation Clinic",
+          "unit": "",
+          "staff": 1,
+          "roles": {
+            "Physician": 1
+          },
+          "color": "#777e86"
+        },
+        {
+          "name": "Elgin Family Health Organization (FHO)",
+          "unit": "2",
+          "staff": 1,
+          "roles": {
+            "Physician": 1
+          },
+          "color": "#2611a8"
+        },
+        {
+          "name": "MediOne Pharmacy",
+          "unit": "",
+          "staff": 1,
+          "roles": {
+            "Pharmacist": 1
+          },
+          "color": "#777e86"
+        },
+        {
+          "name": "Solo Practice",
+          "unit": "2",
+          "staff": 1,
+          "roles": {
+            "Physician": 1
+          },
+          "color": "#777e86"
+        }
+      ],
+      "verified": true,
+      "postal_codes": [
+        "N5P 3N8",
+        "N5P 3P4"
+      ],
+      "color": "#278448"
+    },
+    {
+      "address": "1230 Talbot Street, St. Thomas, Ontario, Canada",
+      "neighbourhood": "Central",
+      "staff": 1,
+      "clinics": [
+        {
+          "name": "Southwestern Public Health",
+          "unit": "",
+          "staff": 1,
+          "roles": {
+            "Physician": 1
+          },
+          "color": "#777e86"
+        }
+      ],
+      "verified": false,
+      "postal_codes": [
+        "N5P 1G9"
+      ],
+      "color": "#278448"
+    },
+    {
+      "address": "154 Fifth Avenue, St. Thomas, Ontario, Canada",
+      "neighbourhood": "Central",
+      "staff": 1,
+      "clinics": [
+        {
+          "name": "Morgan's Your Pharmacy",
+          "unit": "2",
+          "staff": 1,
+          "roles": {
+            "Pharmacist": 1
+          },
+          "color": "#777e86"
+        }
+      ],
+      "verified": true,
+      "postal_codes": [
+        "N5R 4E7"
+      ],
+      "color": "#278448"
+    },
+    {
+      "address": "188 Sunset Drive, St. Thomas, Ontario, Canada",
+      "neighbourhood": "Central",
+      "staff": 1,
+      "clinics": [
+        {
+          "name": "Sunset Pharmacy",
+          "unit": "4",
+          "staff": 1,
+          "roles": {
+            "Pharmacist": 1
+          },
+          "color": "#777e86"
+        }
+      ],
+      "verified": true,
+      "postal_codes": [
+        "N5R 3B9"
+      ],
+      "color": "#278448"
+    },
+    {
+      "address": "19 Elgin Street, St. Thomas, Ontario, Canada",
+      "neighbourhood": "Central",
+      "staff": 5,
+      "clinics": [
+        {
+          "name": "Primepoint",
+          "unit": "",
+          "staff": 5,
+          "roles": {
+            "Physician": 5
+          },
+          "color": "#777e86"
+        }
+      ],
+      "verified": true,
+      "postal_codes": [
+        "N5R 3L7"
+      ],
+      "color": "#278448"
+    },
+    {
+      "address": "204 First Avenue, St. Thomas, Ontario, Canada",
+      "neighbourhood": "Central",
+      "staff": 1,
+      "clinics": [
+        {
+          "name": "Shoppers Drug Mart - Elmwood",
+          "unit": "",
+          "staff": 1,
+          "roles": {
+            "Pharmacist": 1
+          },
+          "color": "#777e86"
+        }
+      ],
+      "verified": true,
+      "postal_codes": [
+        "N5R 4P5"
+      ],
+      "color": "#278448"
+    },
+    {
+      "address": "226 Elm Street, St. Thomas, Ontario, Canada",
+      "neighbourhood": "Central",
+      "staff": 1,
+      "clinics": [
+        {
+          "name": "Elgin Family Health Organization (FHO)",
+          "unit": "",
+          "staff": 1,
+          "roles": {
+            "Physician": 1
+          },
+          "color": "#55a014"
+        }
+      ],
+      "verified": false,
+      "postal_codes": [
+        "N5R 1J5"
+      ],
+      "color": "#278448"
+    },
+    {
+      "address": "230 First Avenue, St. Thomas, Ontario, Canada",
+      "neighbourhood": "Central",
+      "staff": 8,
+      "clinics": [
+        {
+          "name": "Elgin Family Health Organization (FHO)",
+          "unit": "206",
+          "staff": 1,
+          "roles": {
+            "Physician": 1
+          },
+          "color": "#ab36d0"
+        },
+        {
+          "name": "Health Centre Pharmacy",
+          "unit": "",
+          "staff": 2,
+          "roles": {
+            "Pharmacist": 2
+          },
+          "color": "#777e86"
+        },
+        {
+          "name": "Solo Practice",
+          "unit": "108",
+          "staff": 1,
+          "roles": {
+            "Physician": 1
+          },
+          "color": "#777e86"
+        },
+        {
+          "name": "Elgin Community Health Hub",
+          "unit": "109",
+          "staff": 3,
+          "roles": {
+            "Pharmacist": 1,
+            "Nurse Practitioner": 2
+          },
+          "color": "#777e86"
+        },
+        {
+          "name": "Elgin Family Health Organization (FHO)",
+          "unit": "105",
+          "staff": 1,
+          "roles": {
+            "Physician": 1
+          },
+          "color": "#789523"
+        }
+      ],
+      "verified": true,
+      "postal_codes": [
+        "N5R 4P5"
+      ],
+      "color": "#278448"
+    },
+    {
+      "address": "24 First Avenue, St. Thomas, Ontario, Canada",
+      "neighbourhood": "Central",
+      "staff": 1,
+      "clinics": [
+        {
+          "name": "First Ave Pharmacy",
+          "unit": "4",
+          "staff": 1,
+          "roles": {
+            "Pharmacist": 1
+          },
+          "color": "#777e86"
+        }
+      ],
+      "verified": true,
+      "postal_codes": [
+        "N5R 4M5"
+      ],
+      "color": "#278448"
+    },
+    {
+      "address": "25 Elm Street, St. Thomas, Ontario, Canada",
+      "neighbourhood": "Central",
+      "staff": 9,
+      "clinics": [
+        {
+          "name": "Elgin Family Health Organization (FHO)",
+          "unit": "103",
+          "staff": 2,
+          "roles": {
+            "Physician": 2
+          },
+          "color": "#adca8a"
+        },
+        {
+          "name": "Elmdale Medical Pharmacy",
+          "unit": "105",
+          "staff": 1,
+          "roles": {
+            "Pharmacist": 1
+          },
+          "color": "#777e86"
+        },
+        {
+          "name": "Thompson Medical Centre",
+          "unit": "104",
+          "staff": 6,
+          "roles": {
+            "Office Administrators": 1,
+            "Physician": 5
+          },
+          "color": "#777e86"
+        }
+      ],
+      "verified": true,
+      "postal_codes": [
+        "N5R 1H5",
+        "N5R 1H4"
+      ],
+      "color": "#278448"
+    },
+    {
+      "address": "294 Talbot Street, St. Thomas, Ontario, Canada",
+      "neighbourhood": "Central",
+      "staff": 8,
+      "clinics": [
+        {
+          "name": "Talbot Family Health Organization (FHO)",
+          "unit": "1",
+          "staff": 8,
+          "roles": {
+            "Physician": 7,
+            "Medical Administrators": 1
+          },
+          "color": "#e90a10"
+        }
+      ],
+      "verified": false,
+      "postal_codes": [
+        "N5P 4E3"
+      ],
+      "color": "#278448"
+    },
+    {
+      "address": "359 Talbot Street, St. Thomas, Ontario, Canada",
+      "neighbourhood": "Central",
+      "staff": 19,
+      "clinics": [
+        {
+          "name": "Central Community Health Centre",
+          "unit": "",
+          "staff": 19,
+          "roles": {
+            "Physician": 4,
+            "Nurse Practitioner": 5,
+            "Office Administrators": 4,
+            "Nurse": 3,
+            "Social Worker": 3
+          },
+          "color": "#777e86"
+        }
+      ],
+      "verified": true,
+      "postal_codes": [
+        "N5P 1B7"
+      ],
+      "color": "#278448"
+    },
+    {
+      "address": "410 Talbot Street, St. Thomas, Ontario, Canada",
+      "neighbourhood": "Central",
+      "staff": 1,
+      "clinics": [
+        {
+          "name": "Shoppers Drug Mart - Talbot St.",
+          "unit": "",
+          "staff": 1,
+          "roles": {
+            "Pharmacist": 1
+          },
+          "color": "#777e86"
+        }
+      ],
+      "verified": true,
+      "postal_codes": [
+        "N5P 1B9"
+      ],
+      "color": "#278448"
+    },
+    {
+      "address": "417 Wellington Street, St. Thomas, Ontario, Canada",
+      "neighbourhood": "Central",
+      "staff": 12,
+      "clinics": [
+        {
+          "name": "Elmwood Family Health Organization (FHO)",
+          "unit": "111",
+          "staff": 8,
+          "roles": {
+            "Physician": 5,
+            "Nurse Practitioner": 1,
+            "Nurse": 2
+          },
+          "color": "#b53cfb"
+        },
+        {
+          "name": "Pharmasave Elgin Mall",
+          "unit": "109",
+          "staff": 1,
+          "roles": {
+            "Pharmacist": 1
+          },
+          "color": "#777e86"
+        },
+        {
+          "name": "Thames Valley Family Health Team - Elmwood",
+          "unit": "111",
+          "staff": 3,
+          "roles": {
+            "Nurse Practitioner": 1,
+            "Social Worker": 1,
+            "Pharmacist": 1
+          },
+          "color": "#777e86"
+        }
+      ],
+      "verified": true,
+      "postal_codes": [
+        "N5R 5J5"
+      ],
+      "color": "#278448"
+    },
+    {
+      "address": "426 Talbot Street, St. Thomas, Ontario, Canada",
+      "neighbourhood": "Central",
+      "staff": 2,
+      "clinics": [
+        {
+          "name": "Elgin Family Health Organization (FHO)",
+          "unit": "",
+          "staff": 1,
+          "roles": {
+            "Physician": 1
+          },
+          "color": "#4d3ec4"
+        },
+        {
+          "name": "Elgin Pediatrics",
+          "unit": "103",
+          "staff": 1,
+          "roles": {
+            "Pediatrician": 1
+          },
+          "color": "#777e86"
+        }
+      ],
+      "verified": false,
+      "postal_codes": [
+        "N5P 1B9"
+      ],
+      "color": "#278448"
+    },
+    {
+      "address": "460 Wellington Street, St. Thomas, Ontario, Canada",
+      "neighbourhood": "Central",
+      "staff": 11,
+      "clinics": [
+        {
+          "name": "Thames Valley Family Health Team - Windemere",
+          "unit": "202",
+          "staff": 1,
+          "roles": {
+            "Dietician": 1
+          },
+          "color": "#777e86"
+        },
+        {
+          "name": "Thames Valley Family Health Team - Windemere",
+          "unit": "301",
+          "staff": 3,
+          "roles": {
+            "Nurse Practitioner": 2,
+            "Pharmacist": 1
+          },
+          "color": "#777e86"
+        },
+        {
+          "name": "Wellington Medical Pharmacy",
+          "unit": "101",
+          "staff": 1,
+          "roles": {
+            "Pharmacist": 1
+          },
+          "color": "#777e86"
+        },
+        {
+          "name": "Windemere Family Health Organization (FHO)",
+          "unit": "301",
+          "staff": 6,
+          "roles": {
+            "Physician": 6
+          },
+          "color": "#364e8f"
+        }
+      ],
+      "verified": true,
+      "postal_codes": [
+        "N5R 6H9"
+      ],
+      "color": "#278448"
+    },
+    {
+      "address": "475 Talbot Street, St. Thomas, Ontario, Canada",
+      "neighbourhood": "Central",
+      "staff": 2,
+      "clinics": [
+        {
+          "name": "St. Thomas Medical Pharmacy",
+          "unit": "",
+          "staff": 1,
+          "roles": {
+            "Pharmacist": 1
+          },
+          "color": "#777e86"
+        },
+        {
+          "name": "St. Thomas RAAM Clinic/Clinic 217",
+          "unit": "",
+          "staff": 1,
+          "roles": {
+            "Physician": 1
+          },
+          "color": "#777e86"
+        }
+      ],
+      "verified": true,
+      "postal_codes": [
+        "N5P 1C1"
+      ],
+      "color": "#278448"
+    },
+    {
+      "address": "496 Talbot Street, St. Thomas, Ontario, Canada",
+      "neighbourhood": "Central",
+      "staff": 1,
+      "clinics": [
+        {
+          "name": "Nurse practitioner Acute Care Clinic",
+          "unit": "",
+          "staff": 1,
+          "roles": {
+            "Nurse Practitioner": 1
+          },
+          "color": "#777e86"
+        }
+      ],
+      "verified": false,
+      "postal_codes": [
+        "N5P 1C2"
+      ],
+      "color": "#278448"
+    },
+    {
+      "address": "519 Talbot Street, St. Thomas, Ontario, Canada",
+      "neighbourhood": "Central",
+      "staff": 1,
+      "clinics": [
+        {
+          "name": "Yurek Pharmacy",
+          "unit": "",
+          "staff": 1,
+          "roles": {
+            "Pharmacist": 1
+          },
+          "color": "#777e86"
+        }
+      ],
+      "verified": true,
+      "postal_codes": [
+        "N5P 1C3"
+      ],
+      "color": "#278448"
+    },
+    {
+      "address": "6 First Avenue, St. Thomas, Ontario, Canada",
+      "neighbourhood": "Central",
+      "staff": 2,
+      "clinics": [
+        {
+          "name": "Elgin Family Health Organization (FHO)",
+          "unit": "",
+          "staff": 2,
+          "roles": {
+            "Nurse Practitioner": 1,
+            "Physician": 1
+          },
+          "color": "#445676"
+        }
+      ],
+      "verified": false,
+      "postal_codes": [
+        "N5R 4M2"
+      ],
+      "color": "#278448"
+    },
+    {
+      "address": "613 Talbot Street, St. Thomas, Ontario, Canada",
+      "neighbourhood": "Central",
+      "staff": 1,
+      "clinics": [
+        {
+          "name": "Hint of Health Inc",
+          "unit": "",
+          "staff": 1,
+          "roles": {
+            "Nurse Practitioner": 1
+          },
+          "color": "#777e86"
+        }
+      ],
+      "verified": false,
+      "postal_codes": [
+        "N5P 1C6"
+      ],
+      "color": "#278448"
+    },
+    {
+      "address": "9254 Plank Road, Straffordville, Ontario, Canada",
+      "neighbourhood": "East",
+      "staff": 1,
+      "clinics": [
+        {
+          "name": "Straffordville Pharmacy",
+          "unit": "1",
+          "staff": 1,
+          "roles": {
+            "Pharmacist": 1
+          },
+          "color": "#777e86"
+        }
+      ],
+      "verified": true,
+      "postal_codes": [
+        "N0J 1Y0"
+      ],
+      "color": "#2563a6"
+    },
+    {
+      "address": "153 Main Street, West Lorne, Ontario, Canada",
+      "neighbourhood": "West",
+      "staff": 17,
+      "clinics": [
+        {
+          "name": "West Elgin Community Health Centre",
+          "unit": "",
+          "staff": 17,
+          "roles": {
+            "Nurse Practitioner": 5,
+            "Physician": 4,
+            "Office Administrators": 2,
+            "Nurse": 2,
+            "Psychotherapists": 3,
+            "Dietician": 1
+          },
+          "color": "#777e86"
+        }
+      ],
+      "verified": true,
+      "postal_codes": [
+        "N0L 2P0"
+      ],
+      "color": "#6c3f99"
+    },
+    {
+      "address": "175 Main Street, West Lorne, Ontario, Canada",
+      "neighbourhood": "West",
+      "staff": 1,
+      "clinics": [
+        {
+          "name": "West Elgin Pharmacy",
+          "unit": "",
+          "staff": 1,
+          "roles": {
+            "Pharmacist": 1
+          },
+          "color": "#777e86"
+        }
+      ],
+      "verified": false,
+      "postal_codes": [
+        "N0L 2P0"
+      ],
+      "color": "#6c3f99"
+    }
+  ],
+  "unmapped_staff": 0,
+  "mapping_note": "All 158 Elgin staff have candidate service addresses; markers depend on successful address matching."
+}
